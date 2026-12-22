@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "extensions": [
     {
       "slug": "serverkit-gui",
@@ -298,7 +298,7 @@
       "slug": "serverkit-wordpress",
       "display_name": "WordPress",
       "description": "The full WordPress suite: one-click site provisioning, a curated plugin library, environments and promote pipelines, update runs, security hardening, vulnerability scanning, analytics and reports. Offered during onboarding; uninstall it to slim the panel.",
-      "version": "1.0.8",
+      "version": "1.1.0",
       "category": "integration",
       "author": "ServerKit",
       "first_party": true,
@@ -312,14 +312,14 @@
       ],
       "min_panel_version": "1.12.1",
       "max_panel_version": null,
-      "source": "https://github.com/jhd3197/serverkit-wordpress/releases/download/v1.0.8/serverkit-wordpress-1.0.8.zip",
-      "sha256": "de11f53def7825f128e1621a5c6732e6d54c4911e4ece68ad6cd38845b486ff6",
+      "source": "https://github.com/jhd3197/serverkit-wordpress/releases/download/v1.1.0/serverkit-wordpress-1.1.0.zip",
+      "sha256": "56e7aeb960601f6c04dc88d1dc5ae7326e9fa067f6d0b24142adf4b66d158692",
       "repo": "https://github.com/jhd3197/serverkit-wordpress",
       "homepage": "https://github.com/jhd3197/serverkit-wordpress",
       "featured": true,
       "feature_score": 80,
       "logo": "assets/serverkit-wordpress/logo.png",
-      "signature": "RUSisf2r8uF4yydpJmWB5OqVTzVmC+OBOFGThIsZ0g5+DlIg1YCwdNmqch1grnrXJYcIKHpCGi032BeIlp7ijUt+Y2Jl0rNqMAk=",
+      "signature": "RUSisf2r8uF4yxoyjpxy7lP0s6zvRSt28P7PNsCkAlBczwoO7Vr0qsv9VqAYJ17zRf1YqKXS3goBVVdCNYQqzAGxHZVB1qZk9AY=",
       "publisher_key_id": "serverkit-official"
     },
     {
